@@ -1,4 +1,4 @@
-﻿# Contributing to Castor
+# Contributing to Castor
 
 Thank you for contributing to `usecastor`.
 

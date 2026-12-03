@@ -1,4 +1,4 @@
-﻿# Castor Contributor License Agreement (CLA)
+# Castor Contributor License Agreement (CLA)
 
 Thank you for contributing to **Castor** (`usecastor`).
 

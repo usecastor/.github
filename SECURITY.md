@@ -1,4 +1,4 @@
-﻿# Security Policy
+# Security Policy
 
 Castor enforces a 5-layer zero-trust path sandbox, Linux Landlock confinement, lexical shell scanning, and in-memory AST syntax gating.
 
