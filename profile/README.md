@@ -21,10 +21,10 @@
 </p>
 
 <p align="center">
-  <a href="https://usecastor.dev">Website</a> Â·
-  <a href="https://usecastor.dev/proof/">Proof Ledger</a> Â·
-  <a href="https://usecastor.dev/deployments/">Deployment Atlas</a> Â·
-  <a href="https://usecastor.dev/security/">Security</a> Â·
+  <a href="https://usecastor.dev">Website</a> ·
+  <a href="https://usecastor.dev/proof/">Proof Ledger</a> ·
+  <a href="https://usecastor.dev/deployments/">Deployment Atlas</a> ·
+  <a href="https://usecastor.dev/security/">Security</a> ·
   <a href="https://usecastor.dev/notes/">Field Notes</a>
 </p>
 
