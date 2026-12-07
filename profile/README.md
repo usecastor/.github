@@ -23,7 +23,6 @@
 <p align="center">
   <a href="https://usecastor.github.io">Website</a> ·
   <a href="https://usecastor.github.io/proof/">Proof Ledger</a> ·
-  <a href="https://usecastor.github.io/benchmarks/qwen3-8-27b-rtx-3090/">Benchmarks</a> ·
   <a href="https://usecastor.github.io/deployments/">Deployment Atlas</a> ·
   <a href="https://usecastor.github.io/security/">Security</a> ·
   <a href="https://usecastor.github.io/notes/">Field Notes</a>
@@ -43,16 +42,16 @@
 npx -y mcp-castor install --client all
 ```
 
-- **In-process Rust runtime (`< 0.1 ms` tool dispatch):** Exposes `castor_coworker`, `castor_task`, and `castor_server` over stdio MCP so Claude Code, Antigravity, and Cursor can offload workspace execution to local or VPC OpenAI-compatible engines (`vLLM`, `llama.cpp`, `SGLang`).
+- **In-process Rust runtime (`< 0.1 ms` tool dispatch):** Exposes `castor_coworker`, `castor_task`, and `castor_server` over stdio MCP so Claude Code, Antigravity, and Cursor can offload workspace execution to local or VPC OpenAI-compatible engines (`llamAmpere`, `llama.cpp`, `Strata`, `vLLM`, `SGLang`).
 - **DGI firewall & token-budget semaphore:** Rejects overloaded mega-prompts before they burn GPU compute, bounds concurrent KV cache allocation, and keeps cloud orchestrator contexts clean.
-- **Zero-trust containment:** Five-layer canonical path validation, lexical shell scanning, Linux 5.13+ Landlock confinement, and a 27-grammar tree-sitter AST syntax gate with atomic rollback.
+- **Zero-trust containment:** Five-layer canonical path validation, lexical shell scanning, Windows Job Object & POSIX process-group isolation, and a 27-grammar tree-sitter AST syntax gate with atomic rollback.
 
 ### Public Repositories
 
 | Repository | Purpose | License |
 |---|---|---|
 | [`usecastor/castor`](https://github.com/usecastor/castor) | Core Rust MCP microkernel, 5-layer sandbox, AST syntax gate, token-budget semaphore, telemetry ledger, and `mcp-castor` npm shim | AGPL-3.0-only *(dual-license available)* |
-| [`usecastor/usecastor.github.io`](https://github.com/usecastor/usecastor.github.io) | Public site, 90-day telemetry ledger, benchmark proof, field notes, and GPU deployment atlas | AGPL-3.0-only |
+| [`usecastor/usecastor.github.io`](https://github.com/usecastor/usecastor.github.io) | Public site, live production telemetry ledger, benchmark proof, field notes, and GPU deployment atlas | AGPL-3.0-only |
 | [`usecastor/.github`](https://github.com/usecastor/.github) | Organization profile, Contributor License Agreement ([`CLA.md`](../CLA.md)), and security policy | — |
 
 ### Services & Security
